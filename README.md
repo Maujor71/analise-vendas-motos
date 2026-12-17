@@ -1,5 +1,5 @@
 # Quais motos usadas vale comprar para revender?
-
+[![CI](https://github.com/Maujor71/analise-vendas-motos/actions/workflows/ci.yml/badge.svg)](https://github.com/Maujor71/analise-vendas-motos/actions/workflows/ci.yml)
 Análise de **1.061 anúncios de motocicletas usadas** para apoiar uma decisão de compra para revenda: o que se associa ao preço pedido, quais fabricantes concentram a oferta e quais motos passam numa triagem de compra. Reconstrução do trabalho original do repositório `projeto_curso_git`, com medianas, intervalos por bootstrap e tamanho de grupo explícito.
 
 ![Resumo da análise](reports/figura_resumo.png)
