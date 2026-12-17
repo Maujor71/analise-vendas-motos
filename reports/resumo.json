@@ -1,0 +1,54 @@
+{
+  "n_anuncios": 1061,
+  "duplicados_exatos": 6,
+  "ano_min": 1988,
+  "ano_max": 2020,
+  "fabricante_identificado_pct": 100.0,
+  "ex_showroom_ausente_pct": 41.0,
+  "preco_venda": {
+    "mediana": 45000.0,
+    "ic95": [
+      40000.0,
+      45000.0
+    ]
+  },
+  "km": {
+    "mediana": 25000.0,
+    "ic95": [
+      24000.0,
+      27000.0
+    ]
+  },
+  "idade": {
+    "mediana": 5.0,
+    "ic95": [
+      5.0,
+      6.0
+    ]
+  },
+  "idade_x_preco": {
+    "spearman": -0.7002290721027374,
+    "ic95": [
+      -0.7355500938664589,
+      -0.6634681867233074
+    ],
+    "n": 1061
+  },
+  "km_x_preco": {
+    "spearman": -0.5557686806077681,
+    "ic95": [
+      -0.5972277035898197,
+      -0.5125835589520082
+    ],
+    "n": 1061
+  },
+  "km_ano_x_preco": {
+    "spearman": 0.02303205024729612,
+    "ic95": [
+      -0.035560987892676865,
+      0.08428289832546719
+    ],
+    "n": 1058
+  },
+  "candidatas_criterio_original": 157
+}
